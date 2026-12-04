@@ -101,16 +101,13 @@ endif
 
 # Warn about building for 32-bit architectures with Xcode 27+ (ld without ld-classic),
 # which drops armv6 link support and emits armv7/armv7s binaries without classic lazy binding.
-ifeq ($(_THEOS_TARGET_WARNED_32BIT),)
-ifneq ($(filter armv6 armv7 armv7s,$(or $(IPHONE_ARCHS),$(ARCHS))),)
-_THEOS_TARGET_LD_VERSION_OUTPUT := $(shell $(TARGET_LD) $(if $(_THEOS_TARGET_SDK_BIN_PREFIX),-fuse-ld=$(SDKBINPATH)/$(_THEOS_TARGET_SDK_BIN_PREFIX)ld) -Wl,-v 2>&1)
-ifneq ($(findstring PROJECT:ld-,$(_THEOS_TARGET_LD_VERSION_OUTPUT)),)
-ifeq ($(findstring will use ld-classic,$(_THEOS_TARGET_LD_VERSION_OUTPUT)),)
-before-all::
-	@$(PRINT_FORMAT_WARNING) "Building for 32-bit architectures ($(filter armv6 armv7 armv7s,$(or $(IPHONE_ARCHS),$(ARCHS)))), but the current toolchain lacks ld-classic (Xcode 27+). Binaries may fail to link or crash on older iOS versions. More information: https://theos.dev/docs/32-bit-deployment" >&2
-export _THEOS_TARGET_WARNED_32BIT := 1
-endif
-endif
+ifneq ($(THEOS_CURRENT_INSTANCE),)
+ifeq ($(THEOS_CURRENT_ARCH),)
+_THEOS_TARGET_32BIT_ARCHS = $(filter armv6 armv7 armv7s,$(TARGET_ARCHS))
+_THEOS_TARGET_LD_VERSION_OUTPUT = $(shell $(TARGET_LD) $(if $(_THEOS_TARGET_SDK_BIN_PREFIX),-fuse-ld=$(SDKBINPATH)/$(_THEOS_TARGET_SDK_BIN_PREFIX)ld) -Wl,-v 2>&1)
+
+before-$(THEOS_CURRENT_INSTANCE)-all::
+	$(if $(_THEOS_TARGET_32BIT_ARCHS),$(if $(findstring PROJECT:ld-,$(_THEOS_TARGET_LD_VERSION_OUTPUT)),$(if $(findstring will use ld-classic,$(_THEOS_TARGET_LD_VERSION_OUTPUT)),,@$(PRINT_FORMAT_WARNING) "Building $(THEOS_CURRENT_INSTANCE) for 32-bit architectures ($(_THEOS_TARGET_32BIT_ARCHS)), but the current toolchain lacks ld-classic (Xcode 27+). Binaries may fail to link or crash on older iOS versions. More information: https://theos.dev/docs/32-bit-deployment" >&2)))
 endif
 endif
 
