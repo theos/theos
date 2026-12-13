@@ -114,6 +114,6 @@ endif
 # Use of __DATA_CONST causes broken binaries on iOS < 9.
 ifeq ($(_TARGET_VERSION_GE_10_0),1)
 ifeq ($(_DEPLOY_VERSION_GE_9_0),)
-	LEGACYFLAGS := $(LEGACYFLAGS) -Xlinker -no_data_const
+LEGACYFLAGS := $(LEGACYFLAGS) -Xlinker -no_data_const
 endif
 endif
