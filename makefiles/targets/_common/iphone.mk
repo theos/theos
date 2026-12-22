@@ -32,6 +32,7 @@ endif
 
 _THEOS_DARWIN_STABLE_SWIFT_VERSION := 12.2
 
+_DEPLOY_VERSION_GE_15_4 = $(call __simplify,_DEPLOY_VERSION_GE_15_4,$(call __vercmp,$(_THEOS_TARGET_OS_DEPLOYMENT_VERSION),ge,15.4))
 _DEPLOY_VERSION_GE_14_0 = $(call __simplify,_DEPLOY_VERSION_GE_14_0,$(call __vercmp,$(_THEOS_TARGET_OS_DEPLOYMENT_VERSION),ge,14.0))
 _DEPLOY_VERSION_GE_11_0 = $(call __simplify,_DEPLOY_VERSION_GE_11_0,$(call __vercmp,$(_THEOS_TARGET_OS_DEPLOYMENT_VERSION),ge,11.0))
 _DEPLOY_VERSION_GE_9_0 = $(call __simplify,_DEPLOY_VERSION_GE_9_0,$(call __vercmp,$(_THEOS_TARGET_OS_DEPLOYMENT_VERSION),ge,9.0))
@@ -115,5 +116,16 @@ endif
 ifeq ($(_TARGET_VERSION_GE_10_0),1)
 ifeq ($(_DEPLOY_VERSION_GE_9_0),)
 LEGACYFLAGS := $(LEGACYFLAGS) -Xlinker -no_data_const
+endif
+endif
+
+# ObjC class_ro pointer authentication was introduced in iOS 15.4 (Xcode 13.3 / Apple Clang 13.1.6).
+# Explicitly disable it when deploying to earlier iOS versions on arm64e.
+ifeq ($(THEOS_PLATFORM_NAME)-$(THEOS_CURRENT_ARCH),macosx-arm64e)
+ifneq ($(_DEPLOY_VERSION_GE_15_4),1)
+_TARGET_CC_VERSION_GE_1316 := $(call __vercmp,$(_THEOS_TARGET_CC_VERSION),ge,13.1.6)
+ifeq ($(_TARGET_CC_VERSION_GE_1316),1)
+	_THEOS_TARGET_CC_CFLAGS += -fno-ptrauth-objc-class-ro
+endif
 endif
 endif
