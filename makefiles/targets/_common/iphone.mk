@@ -121,13 +121,11 @@ endif
 
 # ObjC class_ro pointer authentication was introduced in iOS 15.4 (Xcode 13.3 / Apple Clang 13.1.6).
 # Explicitly disable it when deploying to earlier iOS versions on arm64e.
-ifeq ($(THEOS_PLATFORM_NAME),macosx)
-ifeq ($(THEOS_CURRENT_ARCH),arm64e)
+ifeq ($(THEOS_PLATFORM_NAME)-$(THEOS_CURRENT_ARCH),macosx-arm64e)
 ifneq ($(_DEPLOY_VERSION_GE_15_4),1)
 _TARGET_CC_VERSION_GE_1316 := $(call __vercmp,$(_THEOS_TARGET_CC_VERSION),ge,13.1.6)
 ifeq ($(_TARGET_CC_VERSION_GE_1316),1)
 	_THEOS_TARGET_CC_CFLAGS += -fno-ptrauth-objc-class-ro
-endif
 endif
 endif
 endif
