@@ -23,8 +23,18 @@ jobs:
           submodules: recursive
           fetch-depth: 1
 
+      # here we define the shorthand ruby version we do this as ruby/setup-ruby states:
+      # "Only the latest patch release of each series is built for newer runner images."
+      - name: Determine Ruby shorthand version
+        id: ruby
+        run: |
+          VERSION=$(cut -d. -f1,2 tmp/.ruby-version)
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
       - uses: ruby/setup-ruby@v1
         with:
+          ruby-version: ${{ steps.ruby.outputs.version }}
+          bundler-cache: true
           working-directory: tmp
 
       - name: Build docs
