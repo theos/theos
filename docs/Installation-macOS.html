@@ -58,17 +58,20 @@
     <p>Install the following prerequisites:</p>
 
     <ul>
-      <li><a href="https://brew.sh/">Homebrew</a>
+      <li><a href="https://brew.sh/">Homebrew</a><sup>1</sup>
         <ul>
           <li>or <a href="https://www.macports.org/install.php">MacPorts</a></li>
           <li>or <a href="https://docs.procurs.us/Installation/macOS.html">Procursus</a></li>
         </ul>
       </li>
-      <li><a href="https://developer.apple.com/download/applications/">Xcode</a><sup>1</sup> is mandatory. The Command Line Tools package isn’t sufficient for Theos to work. Xcode includes toolchains for all Apple platforms.</li>
+      <li><a href="https://developer.apple.com/download/applications/">Xcode</a><sup>2</sup> is mandatory. The Command Line Tools package isn’t sufficient for Theos to work. Xcode includes toolchains for all Apple platforms.</li>
     </ul>
 
     <p><sup>
- <sup>1</sup> Xcode 5.0 or newer. Xcode 4.4 supported, but only when building for ARMv6 (1st/2nd generation iPhone/iPod touch).
+ <sup>1</sup> The package manager to install will depend on the versions they each support and/or your preference.
+ </sup>
+ <sup>
+ <sup>2</sup> Xcode 5.0 or newer. Xcode 4.4 supported, but only when building for ARMv6 (1st/2nd generation iPhone/iPod touch).
  </sup></p>
   </li>
   <li>
@@ -338,6 +341,13 @@ Test_USE_MODULES = 0
           <li>
             <a href="./arm64e-Deployment.html">
               arm64e Deployment
+              
+            </a>
+          </li>
+        
+          <li>
+            <a href="./32-bit-Deployment.html">
+              32-bit Deployment
               
             </a>
           </li>

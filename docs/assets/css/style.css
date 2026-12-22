@@ -232,7 +232,7 @@ a {
   text-decoration: none;
 }
 a:hover {
-  color: rgb(47.2, 118.4, 173.6);
+  color: rgb(18.5098039216%, 46.431372549%, 68.0784313725%);
   text-decoration: underline;
 }
 
@@ -1809,99 +1809,99 @@ progress {
 }
 
 .table-primary {
-  --bs-table-bg: rgb(206.6, 218.2, 236.2);
-  --bs-table-striped-bg: rgb(196.27, 207.29, 224.39);
+  --bs-table-bg: rgb(81.0196078431%, 85.568627451%, 92.6274509804%);
+  --bs-table-striped-bg: rgb(76.968627451%, 81.2901960784%, 87.9960784314%);
   --bs-table-striped-color: #000;
-  --bs-table-active-bg: rgb(185.94, 196.38, 212.58);
+  --bs-table-active-bg: rgb(72.9176470588%, 77.0117647059%, 83.3647058824%);
   --bs-table-active-color: #000;
-  --bs-table-hover-bg: rgb(191.105, 201.835, 218.485);
+  --bs-table-hover-bg: rgb(74.9431372549%, 79.1509803922%, 85.6803921569%);
   --bs-table-hover-color: #000;
   color: #000;
-  border-color: rgb(185.94, 196.38, 212.58);
+  border-color: rgb(72.9176470588%, 77.0117647059%, 83.3647058824%);
 }
 
 .table-secondary {
-  --bs-table-bg: rgb(225.6, 227.4, 229);
-  --bs-table-striped-bg: rgb(214.32, 216.03, 217.55);
+  --bs-table-bg: rgb(88.4705882353%, 89.1764705882%, 89.8039215686%);
+  --bs-table-striped-bg: rgb(84.0470588235%, 84.7176470588%, 85.3137254902%);
   --bs-table-striped-color: #000;
-  --bs-table-active-bg: rgb(203.04, 204.66, 206.1);
+  --bs-table-active-bg: rgb(79.6235294118%, 80.2588235294%, 80.8235294118%);
   --bs-table-active-color: #000;
-  --bs-table-hover-bg: rgb(208.68, 210.345, 211.825);
+  --bs-table-hover-bg: rgb(81.8352941176%, 82.4882352941%, 83.068627451%);
   --bs-table-hover-color: #000;
   color: #000;
-  border-color: rgb(203.04, 204.66, 206.1);
+  border-color: rgb(79.6235294118%, 80.2588235294%, 80.8235294118%);
 }
 
 .table-success {
-  --bs-table-bg: rgb(213, 241.6, 223.8);
-  --bs-table-striped-bg: rgb(202.35, 229.52, 212.61);
+  --bs-table-bg: rgb(83.5294117647%, 94.7450980392%, 87.7647058824%);
+  --bs-table-striped-bg: rgb(79.3529411765%, 90.0078431373%, 83.3764705882%);
   --bs-table-striped-color: #000;
-  --bs-table-active-bg: rgb(191.7, 217.44, 201.42);
+  --bs-table-active-bg: rgb(75.1764705882%, 85.2705882353%, 78.9882352941%);
   --bs-table-active-color: #000;
-  --bs-table-hover-bg: rgb(197.025, 223.48, 207.015);
+  --bs-table-hover-bg: rgb(77.2647058824%, 87.6392156863%, 81.1823529412%);
   --bs-table-hover-color: #000;
   color: #000;
-  border-color: rgb(191.7, 217.44, 201.42);
+  border-color: rgb(75.1764705882%, 85.2705882353%, 78.9882352941%);
 }
 
 .table-info {
-  --bs-table-bg: rgb(206.6, 244.4, 252);
-  --bs-table-striped-bg: rgb(196.27, 232.18, 239.4);
+  --bs-table-bg: rgb(81.0196078431%, 95.8431372549%, 98.8235294118%);
+  --bs-table-striped-bg: rgb(76.968627451%, 91.0509803922%, 93.8823529412%);
   --bs-table-striped-color: #000;
-  --bs-table-active-bg: rgb(185.94, 219.96, 226.8);
+  --bs-table-active-bg: rgb(72.9176470588%, 86.2588235294%, 88.9411764706%);
   --bs-table-active-color: #000;
-  --bs-table-hover-bg: rgb(191.105, 226.07, 233.1);
+  --bs-table-hover-bg: rgb(74.9431372549%, 88.6549019608%, 91.4117647059%);
   --bs-table-hover-color: #000;
   color: #000;
-  border-color: rgb(185.94, 219.96, 226.8);
+  border-color: rgb(72.9176470588%, 86.2588235294%, 88.9411764706%);
 }
 
 .table-warning {
-  --bs-table-bg: rgb(255, 242.6, 205.4);
-  --bs-table-striped-bg: rgb(242.25, 230.47, 195.13);
+  --bs-table-bg: rgb(100%, 95.137254902%, 80.5490196078%);
+  --bs-table-striped-bg: rgb(95%, 90.3803921569%, 76.5215686275%);
   --bs-table-striped-color: #000;
-  --bs-table-active-bg: rgb(229.5, 218.34, 184.86);
+  --bs-table-active-bg: rgb(90%, 85.6235294118%, 72.4941176471%);
   --bs-table-active-color: #000;
-  --bs-table-hover-bg: rgb(235.875, 224.405, 189.995);
+  --bs-table-hover-bg: rgb(92.5%, 88.0019607843%, 74.5078431373%);
   --bs-table-hover-color: #000;
   color: #000;
-  border-color: rgb(229.5, 218.34, 184.86);
+  border-color: rgb(90%, 85.6235294118%, 72.4941176471%);
 }
 
 .table-danger {
-  --bs-table-bg: rgb(248, 214.6, 217.8);
-  --bs-table-striped-bg: rgb(235.6, 203.87, 206.91);
+  --bs-table-bg: rgb(97.2549019608%, 84.1568627451%, 85.4117647059%);
+  --bs-table-striped-bg: rgb(92.3921568627%, 79.9490196078%, 81.1411764706%);
   --bs-table-striped-color: #000;
-  --bs-table-active-bg: rgb(223.2, 193.14, 196.02);
+  --bs-table-active-bg: rgb(87.5294117647%, 75.7411764706%, 76.8705882353%);
   --bs-table-active-color: #000;
-  --bs-table-hover-bg: rgb(229.4, 198.505, 201.465);
+  --bs-table-hover-bg: rgb(89.9607843137%, 77.8450980392%, 79.0058823529%);
   --bs-table-hover-color: #000;
   color: #000;
-  border-color: rgb(223.2, 193.14, 196.02);
+  border-color: rgb(87.5294117647%, 75.7411764706%, 76.8705882353%);
 }
 
 .table-light {
   --bs-table-bg: #f8f9fa;
-  --bs-table-striped-bg: rgb(235.6, 236.55, 237.5);
+  --bs-table-striped-bg: rgb(92.3921568627%, 92.7647058824%, 93.137254902%);
   --bs-table-striped-color: #000;
-  --bs-table-active-bg: rgb(223.2, 224.1, 225);
+  --bs-table-active-bg: rgb(87.5294117647%, 87.8823529412%, 88.2352941176%);
   --bs-table-active-color: #000;
-  --bs-table-hover-bg: rgb(229.4, 230.325, 231.25);
+  --bs-table-hover-bg: rgb(89.9607843137%, 90.3235294118%, 90.6862745098%);
   --bs-table-hover-color: #000;
   color: #000;
-  border-color: rgb(223.2, 224.1, 225);
+  border-color: rgb(87.5294117647%, 87.8823529412%, 88.2352941176%);
 }
 
 .table-dark {
   --bs-table-bg: #212529;
-  --bs-table-striped-bg: rgb(44.1, 47.9, 51.7);
+  --bs-table-striped-bg: rgb(17.2941176471%, 18.7843137255%, 20.2745098039%);
   --bs-table-striped-color: #fff;
-  --bs-table-active-bg: rgb(55.2, 58.8, 62.4);
+  --bs-table-active-bg: rgb(21.6470588235%, 23.0588235294%, 24.4705882353%);
   --bs-table-active-color: #fff;
-  --bs-table-hover-bg: rgb(49.65, 53.35, 57.05);
+  --bs-table-hover-bg: rgb(19.4705882353%, 20.9215686275%, 22.3725490196%);
   --bs-table-hover-color: #fff;
   color: #fff;
-  border-color: rgb(55.2, 58.8, 62.4);
+  border-color: rgb(21.6470588235%, 23.0588235294%, 24.4705882353%);
 }
 
 .table-responsive {
@@ -2033,7 +2033,7 @@ progress {
   }
 }
 .form-control:hover:not(:disabled):not([readonly])::file-selector-button {
-  background-color: rgb(221.35, 224.2, 227.05);
+  background-color: rgb(86.8039215686%, 87.9215686275%, 89.0392156863%);
 }
 .form-control::-webkit-file-upload-button {
   padding: 0.375rem 0.75rem;
@@ -2055,7 +2055,7 @@ progress {
   }
 }
 .form-control:hover:not(:disabled):not([readonly])::-webkit-file-upload-button {
-  background-color: rgb(221.35, 224.2, 227.05);
+  background-color: rgb(86.8039215686%, 87.9215686275%, 89.0392156863%);
 }
 
 .form-control-plaintext {
@@ -2333,7 +2333,7 @@ textarea.form-control-lg {
   appearance: none;
 }
 .form-range::-webkit-slider-thumb:active {
-  background-color: rgb(182.4, 199.8, 226.8);
+  background-color: rgb(71.5294117647%, 78.3529411765%, 88.9411764706%);
 }
 .form-range::-webkit-slider-runnable-track {
   width: 100%;
@@ -2361,7 +2361,7 @@ textarea.form-control-lg {
   appearance: none;
 }
 .form-range::-moz-range-thumb:active {
-  background-color: rgb(182.4, 199.8, 226.8);
+  background-color: rgb(71.5294117647%, 78.3529411765%, 88.9411764706%);
 }
 .form-range::-moz-range-track {
   width: 100%;
@@ -2734,22 +2734,22 @@ textarea.form-control-lg {
 }
 .btn-primary:hover {
   color: #fff;
-  background-color: rgb(11.05, 60.35, 136.85);
-  border-color: rgb(10.4, 56.8, 128.8);
+  background-color: rgb(4.3333333333%, 23.6666666667%, 53.6666666667%);
+  border-color: rgb(4.0784313725%, 22.2745098039%, 50.5098039216%);
 }
 .btn-check:focus + .btn-primary, .btn-primary:focus {
   color: #fff;
-  background-color: rgb(11.05, 60.35, 136.85);
-  border-color: rgb(10.4, 56.8, 128.8);
-  box-shadow: 0 0 0 0.25rem rgba(49.3, 98.6, 175.1, 0.5);
+  background-color: rgb(4.3333333333%, 23.6666666667%, 53.6666666667%);
+  border-color: rgb(4.0784313725%, 22.2745098039%, 50.5098039216%);
+  box-shadow: 0 0 0 0.25rem rgba(19.3333333333%, 38.6666666667%, 68.6666666667%, 0.5);
 }
 .btn-check:checked + .btn-primary, .btn-check:active + .btn-primary, .btn-primary:active, .btn-primary.active, .show > .btn-primary.dropdown-toggle {
   color: #fff;
-  background-color: rgb(10.4, 56.8, 128.8);
-  border-color: rgb(9.75, 53.25, 120.75);
+  background-color: rgb(4.0784313725%, 22.2745098039%, 50.5098039216%);
+  border-color: rgb(3.8235294118%, 20.8823529412%, 47.3529411765%);
 }
 .btn-check:checked + .btn-primary:focus, .btn-check:active + .btn-primary:focus, .btn-primary:active:focus, .btn-primary.active:focus, .show > .btn-primary.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(49.3, 98.6, 175.1, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(19.3333333333%, 38.6666666667%, 68.6666666667%, 0.5);
 }
 .btn-primary:disabled, .btn-primary.disabled {
   color: #fff;
@@ -2764,22 +2764,22 @@ textarea.form-control-lg {
 }
 .btn-secondary:hover {
   color: #fff;
-  background-color: rgb(91.8, 99.45, 106.25);
-  border-color: rgb(86.4, 93.6, 100);
+  background-color: rgb(36%, 39%, 41.6666666667%);
+  border-color: rgb(33.8823529412%, 36.7058823529%, 39.2156862745%);
 }
 .btn-check:focus + .btn-secondary, .btn-secondary:focus {
   color: #fff;
-  background-color: rgb(91.8, 99.45, 106.25);
-  border-color: rgb(86.4, 93.6, 100);
-  box-shadow: 0 0 0 0.25rem rgba(130.05, 137.7, 144.5, 0.5);
+  background-color: rgb(36%, 39%, 41.6666666667%);
+  border-color: rgb(33.8823529412%, 36.7058823529%, 39.2156862745%);
+  box-shadow: 0 0 0 0.25rem rgba(51%, 54%, 56.6666666667%, 0.5);
 }
 .btn-check:checked + .btn-secondary, .btn-check:active + .btn-secondary, .btn-secondary:active, .btn-secondary.active, .show > .btn-secondary.dropdown-toggle {
   color: #fff;
-  background-color: rgb(86.4, 93.6, 100);
-  border-color: rgb(81, 87.75, 93.75);
+  background-color: rgb(33.8823529412%, 36.7058823529%, 39.2156862745%);
+  border-color: rgb(31.7647058824%, 34.4117647059%, 36.7647058824%);
 }
 .btn-check:checked + .btn-secondary:focus, .btn-check:active + .btn-secondary:focus, .btn-secondary:active:focus, .btn-secondary.active:focus, .show > .btn-secondary.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(130.05, 137.7, 144.5, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(51%, 54%, 56.6666666667%, 0.5);
 }
 .btn-secondary:disabled, .btn-secondary.disabled {
   color: #fff;
@@ -2794,22 +2794,22 @@ textarea.form-control-lg {
 }
 .btn-success:hover {
   color: #000;
-  background-color: rgb(76.5, 198.05, 122.4);
-  border-color: rgb(66, 194.7, 114.6);
+  background-color: rgb(30%, 77.6666666667%, 48%);
+  border-color: rgb(25.8823529412%, 76.3529411765%, 44.9411764706%);
 }
 .btn-check:focus + .btn-success, .btn-success:focus {
   color: #000;
-  background-color: rgb(76.5, 198.05, 122.4);
-  border-color: rgb(66, 194.7, 114.6);
-  box-shadow: 0 0 0 0.25rem rgba(38.25, 159.8, 84.15, 0.5);
+  background-color: rgb(30%, 77.6666666667%, 48%);
+  border-color: rgb(25.8823529412%, 76.3529411765%, 44.9411764706%);
+  box-shadow: 0 0 0 0.25rem rgba(15%, 62.6666666667%, 33%, 0.5);
 }
 .btn-check:checked + .btn-success, .btn-check:active + .btn-success, .btn-success:active, .btn-success.active, .show > .btn-success.dropdown-toggle {
   color: #000;
-  background-color: rgb(87, 201.4, 130.2);
-  border-color: rgb(66, 194.7, 114.6);
+  background-color: rgb(34.1176470588%, 78.9803921569%, 51.0588235294%);
+  border-color: rgb(25.8823529412%, 76.3529411765%, 44.9411764706%);
 }
 .btn-check:checked + .btn-success:focus, .btn-check:active + .btn-success:focus, .btn-success:active:focus, .btn-success.active:focus, .show > .btn-success.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(38.25, 159.8, 84.15, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(15%, 62.6666666667%, 33%, 0.5);
 }
 .btn-success:disabled, .btn-success.disabled {
   color: #000;
@@ -2824,22 +2824,22 @@ textarea.form-control-lg {
 }
 .btn-info:hover {
   color: #000;
-  background-color: rgb(49.3, 209.95, 242.25);
-  border-color: rgb(37.2, 207.3, 241.5);
+  background-color: rgb(19.3333333333%, 82.3333333333%, 95%);
+  border-color: rgb(14.5882352941%, 81.2941176471%, 94.7058823529%);
 }
 .btn-check:focus + .btn-info, .btn-info:focus {
   color: #000;
-  background-color: rgb(49.3, 209.95, 242.25);
-  border-color: rgb(37.2, 207.3, 241.5);
-  box-shadow: 0 0 0 0.25rem rgba(11.05, 171.7, 204, 0.5);
+  background-color: rgb(19.3333333333%, 82.3333333333%, 95%);
+  border-color: rgb(14.5882352941%, 81.2941176471%, 94.7058823529%);
+  box-shadow: 0 0 0 0.25rem rgba(4.3333333333%, 67.3333333333%, 80%, 0.5);
 }
 .btn-check:checked + .btn-info, .btn-check:active + .btn-info, .btn-info:active, .btn-info.active, .show > .btn-info.dropdown-toggle {
   color: #000;
-  background-color: rgb(61.4, 212.6, 243);
-  border-color: rgb(37.2, 207.3, 241.5);
+  background-color: rgb(24.0784313725%, 83.3725490196%, 95.2941176471%);
+  border-color: rgb(14.5882352941%, 81.2941176471%, 94.7058823529%);
 }
 .btn-check:checked + .btn-info:focus, .btn-check:active + .btn-info:focus, .btn-info:active:focus, .btn-info.active:focus, .show > .btn-info.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(11.05, 171.7, 204, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(4.3333333333%, 67.3333333333%, 80%, 0.5);
 }
 .btn-info:disabled, .btn-info.disabled {
   color: #000;
@@ -2854,22 +2854,22 @@ textarea.form-control-lg {
 }
 .btn-warning:hover {
   color: #000;
-  background-color: rgb(255, 202.3, 44.2);
-  border-color: rgb(255, 199.2, 31.8);
+  background-color: rgb(100%, 79.3333333333%, 17.3333333333%);
+  border-color: rgb(100%, 78.1176470588%, 12.4705882353%);
 }
 .btn-check:focus + .btn-warning, .btn-warning:focus {
   color: #000;
-  background-color: rgb(255, 202.3, 44.2);
-  border-color: rgb(255, 199.2, 31.8);
-  box-shadow: 0 0 0 0.25rem rgba(216.75, 164.05, 5.95, 0.5);
+  background-color: rgb(100%, 79.3333333333%, 17.3333333333%);
+  border-color: rgb(100%, 78.1176470588%, 12.4705882353%);
+  box-shadow: 0 0 0 0.25rem rgba(85%, 64.3333333333%, 2.3333333333%, 0.5);
 }
 .btn-check:checked + .btn-warning, .btn-check:active + .btn-warning, .btn-warning:active, .btn-warning.active, .show > .btn-warning.dropdown-toggle {
   color: #000;
-  background-color: rgb(255, 205.4, 56.6);
-  border-color: rgb(255, 199.2, 31.8);
+  background-color: rgb(100%, 80.5490196078%, 22.1960784314%);
+  border-color: rgb(100%, 78.1176470588%, 12.4705882353%);
 }
 .btn-check:checked + .btn-warning:focus, .btn-check:active + .btn-warning:focus, .btn-warning:active:focus, .btn-warning.active:focus, .show > .btn-warning.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(216.75, 164.05, 5.95, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(85%, 64.3333333333%, 2.3333333333%, 0.5);
 }
 .btn-warning:disabled, .btn-warning.disabled {
   color: #000;
@@ -2884,22 +2884,22 @@ textarea.form-control-lg {
 }
 .btn-danger:hover {
   color: #fff;
-  background-color: rgb(187, 45.05, 58.65);
-  border-color: rgb(176, 42.4, 55.2);
+  background-color: rgb(73.3333333333%, 17.6666666667%, 23%);
+  border-color: rgb(69.0196078431%, 16.6274509804%, 21.6470588235%);
 }
 .btn-check:focus + .btn-danger, .btn-danger:focus {
   color: #fff;
-  background-color: rgb(187, 45.05, 58.65);
-  border-color: rgb(176, 42.4, 55.2);
-  box-shadow: 0 0 0 0.25rem rgba(225.25, 83.3, 96.9, 0.5);
+  background-color: rgb(73.3333333333%, 17.6666666667%, 23%);
+  border-color: rgb(69.0196078431%, 16.6274509804%, 21.6470588235%);
+  box-shadow: 0 0 0 0.25rem rgba(88.3333333333%, 32.6666666667%, 38%, 0.5);
 }
 .btn-check:checked + .btn-danger, .btn-check:active + .btn-danger, .btn-danger:active, .btn-danger.active, .show > .btn-danger.dropdown-toggle {
   color: #fff;
-  background-color: rgb(176, 42.4, 55.2);
-  border-color: rgb(165, 39.75, 51.75);
+  background-color: rgb(69.0196078431%, 16.6274509804%, 21.6470588235%);
+  border-color: rgb(64.7058823529%, 15.5882352941%, 20.2941176471%);
 }
 .btn-check:checked + .btn-danger:focus, .btn-check:active + .btn-danger:focus, .btn-danger:active:focus, .btn-danger.active:focus, .show > .btn-danger.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(225.25, 83.3, 96.9, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(88.3333333333%, 32.6666666667%, 38%, 0.5);
 }
 .btn-danger:disabled, .btn-danger.disabled {
   color: #fff;
@@ -2914,22 +2914,22 @@ textarea.form-control-lg {
 }
 .btn-light:hover {
   color: #000;
-  background-color: rgb(249.05, 249.9, 250.75);
-  border-color: rgb(248.7, 249.6, 250.5);
+  background-color: rgb(97.6666666667%, 98%, 98.3333333333%);
+  border-color: rgb(97.5294117647%, 97.8823529412%, 98.2352941176%);
 }
 .btn-check:focus + .btn-light, .btn-light:focus {
   color: #000;
-  background-color: rgb(249.05, 249.9, 250.75);
-  border-color: rgb(248.7, 249.6, 250.5);
-  box-shadow: 0 0 0 0.25rem rgba(210.8, 211.65, 212.5, 0.5);
+  background-color: rgb(97.6666666667%, 98%, 98.3333333333%);
+  border-color: rgb(97.5294117647%, 97.8823529412%, 98.2352941176%);
+  box-shadow: 0 0 0 0.25rem rgba(82.6666666667%, 83%, 83.3333333333%, 0.5);
 }
 .btn-check:checked + .btn-light, .btn-check:active + .btn-light, .btn-light:active, .btn-light.active, .show > .btn-light.dropdown-toggle {
   color: #000;
-  background-color: rgb(249.4, 250.2, 251);
-  border-color: rgb(248.7, 249.6, 250.5);
+  background-color: rgb(97.8039215686%, 98.1176470588%, 98.431372549%);
+  border-color: rgb(97.5294117647%, 97.8823529412%, 98.2352941176%);
 }
 .btn-check:checked + .btn-light:focus, .btn-check:active + .btn-light:focus, .btn-light:active:focus, .btn-light.active:focus, .show > .btn-light.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(210.8, 211.65, 212.5, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(82.6666666667%, 83%, 83.3333333333%, 0.5);
 }
 .btn-light:disabled, .btn-light.disabled {
   color: #000;
@@ -2944,22 +2944,22 @@ textarea.form-control-lg {
 }
 .btn-dark:hover {
   color: #fff;
-  background-color: rgb(28.05, 31.45, 34.85);
-  border-color: rgb(26.4, 29.6, 32.8);
+  background-color: rgb(11%, 12.3333333333%, 13.6666666667%);
+  border-color: rgb(10.3529411765%, 11.6078431373%, 12.862745098%);
 }
 .btn-check:focus + .btn-dark, .btn-dark:focus {
   color: #fff;
-  background-color: rgb(28.05, 31.45, 34.85);
-  border-color: rgb(26.4, 29.6, 32.8);
-  box-shadow: 0 0 0 0.25rem rgba(66.3, 69.7, 73.1, 0.5);
+  background-color: rgb(11%, 12.3333333333%, 13.6666666667%);
+  border-color: rgb(10.3529411765%, 11.6078431373%, 12.862745098%);
+  box-shadow: 0 0 0 0.25rem rgba(26%, 27.3333333333%, 28.6666666667%, 0.5);
 }
 .btn-check:checked + .btn-dark, .btn-check:active + .btn-dark, .btn-dark:active, .btn-dark.active, .show > .btn-dark.dropdown-toggle {
   color: #fff;
-  background-color: rgb(26.4, 29.6, 32.8);
-  border-color: rgb(24.75, 27.75, 30.75);
+  background-color: rgb(10.3529411765%, 11.6078431373%, 12.862745098%);
+  border-color: rgb(9.7058823529%, 10.8823529412%, 12.0588235294%);
 }
 .btn-check:checked + .btn-dark:focus, .btn-check:active + .btn-dark:focus, .btn-dark:active:focus, .btn-dark.active:focus, .show > .btn-dark.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.25rem rgba(66.3, 69.7, 73.1, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(26%, 27.3333333333%, 28.6666666667%, 0.5);
 }
 .btn-dark:disabled, .btn-dark.disabled {
   color: #fff;
@@ -3173,7 +3173,7 @@ textarea.form-control-lg {
   text-decoration: none;
 }
 .btn-link:hover {
-  color: rgb(47.2, 118.4, 173.6);
+  color: rgb(18.5098039216%, 46.431372549%, 68.0784313725%);
   text-decoration: underline;
 }
 .btn-link:focus {
@@ -3470,7 +3470,7 @@ textarea.form-control-lg {
   border: 0;
 }
 .dropdown-item:hover, .dropdown-item:focus {
-  color: rgb(29.7, 33.3, 36.9);
+  color: rgb(11.6470588235%, 13.0588235294%, 14.4705882353%);
   text-decoration: none;
   background-color: #e9ecef;
 }
@@ -3649,7 +3649,7 @@ textarea.form-control-lg {
   }
 }
 .nav-link:hover, .nav-link:focus {
-  color: rgb(47.2, 118.4, 173.6);
+  color: rgb(18.5098039216%, 46.431372549%, 68.0784313725%);
   text-decoration: none;
 }
 .nav-link.disabled {
@@ -4389,12 +4389,12 @@ textarea.form-control-lg {
   }
 }
 .accordion-button:not(.collapsed) {
-  color: rgb(11.7, 63.9, 144.9);
-  background-color: rgb(230.8, 236.6, 245.6);
+  color: rgb(4.5882352941%, 25.0588235294%, 56.8235294118%);
+  background-color: rgb(90.5098039216%, 92.7843137255%, 96.3137254902%);
   box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.125);
 }
 .accordion-button:not(.collapsed)::after {
-  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='rgb%2811.7, 63.9, 144.9%29'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='rgb%284.5882352941%, 25.0588235294%, 56.8235294118%%29'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
   transform: rotate(-180deg);
 }
 .accordion-button::after {
@@ -4519,14 +4519,14 @@ textarea.form-control-lg {
 }
 .page-link:hover {
   z-index: 2;
-  color: rgb(47.2, 118.4, 173.6);
+  color: rgb(18.5098039216%, 46.431372549%, 68.0784313725%);
   text-decoration: none;
   background-color: #e9ecef;
   border-color: #dee2e6;
 }
 .page-link:focus {
   z-index: 3;
-  color: rgb(47.2, 118.4, 173.6);
+  color: rgb(18.5098039216%, 46.431372549%, 68.0784313725%);
   background-color: #e9ecef;
   outline: 0;
   box-shadow: 0 0 0 0.25rem rgba(13, 71, 161, 0.25);
@@ -4636,75 +4636,75 @@ textarea.form-control-lg {
 }
 
 .alert-primary {
-  color: rgb(7.8, 42.6, 96.6);
-  background-color: rgb(206.6, 218.2, 236.2);
-  border-color: rgb(182.4, 199.8, 226.8);
+  color: rgb(3.0588235294%, 16.7058823529%, 37.8823529412%);
+  background-color: rgb(81.0196078431%, 85.568627451%, 92.6274509804%);
+  border-color: rgb(71.5294117647%, 78.3529411765%, 88.9411764706%);
 }
 .alert-primary .alert-link {
-  color: rgb(6.24, 34.08, 77.28);
+  color: rgb(2.4470588235%, 13.3647058824%, 30.3058823529%);
 }
 
 .alert-secondary {
-  color: rgb(64.8, 70.2, 75);
-  background-color: rgb(225.6, 227.4, 229);
-  border-color: rgb(210.9, 213.6, 216);
+  color: rgb(25.4117647059%, 27.5294117647%, 29.4117647059%);
+  background-color: rgb(88.4705882353%, 89.1764705882%, 89.8039215686%);
+  border-color: rgb(82.7058823529%, 83.7647058824%, 84.7058823529%);
 }
 .alert-secondary .alert-link {
-  color: rgb(51.84, 56.16, 60);
+  color: rgb(20.3294117647%, 22.0235294118%, 23.5294117647%);
 }
 
 .alert-success {
-  color: rgb(27, 112.8, 59.4);
-  background-color: rgb(213, 241.6, 223.8);
-  border-color: rgb(192, 234.9, 208.2);
+  color: rgb(10.5882352941%, 44.2352941176%, 23.2941176471%);
+  background-color: rgb(83.5294117647%, 94.7450980392%, 87.7647058824%);
+  border-color: rgb(75.2941176471%, 92.1176470588%, 81.6470588235%);
 }
 .alert-success .alert-link {
-  color: rgb(21.6, 90.24, 47.52);
+  color: rgb(8.4705882353%, 35.3882352941%, 18.6352941176%);
 }
 
 .alert-info {
-  color: rgb(5.2, 80.8, 96);
-  background-color: rgb(206.6, 244.4, 252);
-  border-color: rgb(182.4, 239.1, 250.5);
+  color: rgb(2.0392156863%, 31.6862745098%, 37.6470588235%);
+  background-color: rgb(81.0196078431%, 95.8431372549%, 98.8235294118%);
+  border-color: rgb(71.5294117647%, 93.7647058824%, 98.2352941176%);
 }
 .alert-info .alert-link {
-  color: rgb(4.16, 64.64, 76.8);
+  color: rgb(1.631372549%, 25.3490196078%, 30.1176470588%);
 }
 
 .alert-warning {
-  color: rgb(102, 77.2, 2.8);
-  background-color: rgb(255, 242.6, 205.4);
-  border-color: rgb(255, 236.4, 180.6);
+  color: rgb(40%, 30.2745098039%, 1.0980392157%);
+  background-color: rgb(100%, 95.137254902%, 80.5490196078%);
+  border-color: rgb(100%, 92.7058823529%, 70.8235294118%);
 }
 .alert-warning .alert-link {
-  color: rgb(81.6, 61.76, 2.24);
+  color: rgb(32%, 24.2196078431%, 0.8784313725%);
 }
 
 .alert-danger {
-  color: rgb(132, 31.8, 41.4);
-  background-color: rgb(248, 214.6, 217.8);
-  border-color: rgb(244.5, 194.4, 199.2);
+  color: rgb(51.7647058824%, 12.4705882353%, 16.2352941176%);
+  background-color: rgb(97.2549019608%, 84.1568627451%, 85.4117647059%);
+  border-color: rgb(95.8823529412%, 76.2352941176%, 78.1176470588%);
 }
 .alert-danger .alert-link {
-  color: rgb(105.6, 25.44, 33.12);
+  color: rgb(41.4117647059%, 9.9764705882%, 12.9882352941%);
 }
 
 .alert-light {
-  color: rgb(99.2, 99.6, 100);
-  background-color: rgb(253.6, 253.8, 254);
-  border-color: rgb(252.9, 253.2, 253.5);
+  color: rgb(38.9019607843%, 39.0588235294%, 39.2156862745%);
+  background-color: rgb(99.4509803922%, 99.5294117647%, 99.6078431373%);
+  border-color: rgb(99.1764705882%, 99.2941176471%, 99.4117647059%);
 }
 .alert-light .alert-link {
-  color: rgb(79.36, 79.68, 80);
+  color: rgb(31.1215686275%, 31.2470588235%, 31.3725490196%);
 }
 
 .alert-dark {
-  color: rgb(19.8, 22.2, 24.6);
-  background-color: rgb(210.6, 211.4, 212.2);
-  border-color: rgb(188.4, 189.6, 190.8);
+  color: rgb(7.7647058824%, 8.7058823529%, 9.6470588235%);
+  background-color: rgb(82.5882352941%, 82.9019607843%, 83.2156862745%);
+  border-color: rgb(73.8823529412%, 74.3529411765%, 74.8235294118%);
 }
 .alert-dark .alert-link {
-  color: rgb(15.84, 17.76, 19.68);
+  color: rgb(6.2117647059%, 6.9647058824%, 7.7176470588%);
 }
 
 @keyframes progress-bar-stripes {
@@ -4974,115 +4974,115 @@ textarea.form-control-lg {
 }
 
 .list-group-item-primary {
-  color: rgb(7.8, 42.6, 96.6);
-  background-color: rgb(206.6, 218.2, 236.2);
+  color: rgb(3.0588235294%, 16.7058823529%, 37.8823529412%);
+  background-color: rgb(81.0196078431%, 85.568627451%, 92.6274509804%);
 }
 .list-group-item-primary.list-group-item-action:hover, .list-group-item-primary.list-group-item-action:focus {
-  color: rgb(7.8, 42.6, 96.6);
-  background-color: rgb(185.94, 196.38, 212.58);
+  color: rgb(3.0588235294%, 16.7058823529%, 37.8823529412%);
+  background-color: rgb(72.9176470588%, 77.0117647059%, 83.3647058824%);
 }
 .list-group-item-primary.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(7.8, 42.6, 96.6);
-  border-color: rgb(7.8, 42.6, 96.6);
+  background-color: rgb(3.0588235294%, 16.7058823529%, 37.8823529412%);
+  border-color: rgb(3.0588235294%, 16.7058823529%, 37.8823529412%);
 }
 
 .list-group-item-secondary {
-  color: rgb(64.8, 70.2, 75);
-  background-color: rgb(225.6, 227.4, 229);
+  color: rgb(25.4117647059%, 27.5294117647%, 29.4117647059%);
+  background-color: rgb(88.4705882353%, 89.1764705882%, 89.8039215686%);
 }
 .list-group-item-secondary.list-group-item-action:hover, .list-group-item-secondary.list-group-item-action:focus {
-  color: rgb(64.8, 70.2, 75);
-  background-color: rgb(203.04, 204.66, 206.1);
+  color: rgb(25.4117647059%, 27.5294117647%, 29.4117647059%);
+  background-color: rgb(79.6235294118%, 80.2588235294%, 80.8235294118%);
 }
 .list-group-item-secondary.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(64.8, 70.2, 75);
-  border-color: rgb(64.8, 70.2, 75);
+  background-color: rgb(25.4117647059%, 27.5294117647%, 29.4117647059%);
+  border-color: rgb(25.4117647059%, 27.5294117647%, 29.4117647059%);
 }
 
 .list-group-item-success {
-  color: rgb(27, 112.8, 59.4);
-  background-color: rgb(213, 241.6, 223.8);
+  color: rgb(10.5882352941%, 44.2352941176%, 23.2941176471%);
+  background-color: rgb(83.5294117647%, 94.7450980392%, 87.7647058824%);
 }
 .list-group-item-success.list-group-item-action:hover, .list-group-item-success.list-group-item-action:focus {
-  color: rgb(27, 112.8, 59.4);
-  background-color: rgb(191.7, 217.44, 201.42);
+  color: rgb(10.5882352941%, 44.2352941176%, 23.2941176471%);
+  background-color: rgb(75.1764705882%, 85.2705882353%, 78.9882352941%);
 }
 .list-group-item-success.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(27, 112.8, 59.4);
-  border-color: rgb(27, 112.8, 59.4);
+  background-color: rgb(10.5882352941%, 44.2352941176%, 23.2941176471%);
+  border-color: rgb(10.5882352941%, 44.2352941176%, 23.2941176471%);
 }
 
 .list-group-item-info {
-  color: rgb(5.2, 80.8, 96);
-  background-color: rgb(206.6, 244.4, 252);
+  color: rgb(2.0392156863%, 31.6862745098%, 37.6470588235%);
+  background-color: rgb(81.0196078431%, 95.8431372549%, 98.8235294118%);
 }
 .list-group-item-info.list-group-item-action:hover, .list-group-item-info.list-group-item-action:focus {
-  color: rgb(5.2, 80.8, 96);
-  background-color: rgb(185.94, 219.96, 226.8);
+  color: rgb(2.0392156863%, 31.6862745098%, 37.6470588235%);
+  background-color: rgb(72.9176470588%, 86.2588235294%, 88.9411764706%);
 }
 .list-group-item-info.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(5.2, 80.8, 96);
-  border-color: rgb(5.2, 80.8, 96);
+  background-color: rgb(2.0392156863%, 31.6862745098%, 37.6470588235%);
+  border-color: rgb(2.0392156863%, 31.6862745098%, 37.6470588235%);
 }
 
 .list-group-item-warning {
-  color: rgb(102, 77.2, 2.8);
-  background-color: rgb(255, 242.6, 205.4);
+  color: rgb(40%, 30.2745098039%, 1.0980392157%);
+  background-color: rgb(100%, 95.137254902%, 80.5490196078%);
 }
 .list-group-item-warning.list-group-item-action:hover, .list-group-item-warning.list-group-item-action:focus {
-  color: rgb(102, 77.2, 2.8);
-  background-color: rgb(229.5, 218.34, 184.86);
+  color: rgb(40%, 30.2745098039%, 1.0980392157%);
+  background-color: rgb(90%, 85.6235294118%, 72.4941176471%);
 }
 .list-group-item-warning.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(102, 77.2, 2.8);
-  border-color: rgb(102, 77.2, 2.8);
+  background-color: rgb(40%, 30.2745098039%, 1.0980392157%);
+  border-color: rgb(40%, 30.2745098039%, 1.0980392157%);
 }
 
 .list-group-item-danger {
-  color: rgb(132, 31.8, 41.4);
-  background-color: rgb(248, 214.6, 217.8);
+  color: rgb(51.7647058824%, 12.4705882353%, 16.2352941176%);
+  background-color: rgb(97.2549019608%, 84.1568627451%, 85.4117647059%);
 }
 .list-group-item-danger.list-group-item-action:hover, .list-group-item-danger.list-group-item-action:focus {
-  color: rgb(132, 31.8, 41.4);
-  background-color: rgb(223.2, 193.14, 196.02);
+  color: rgb(51.7647058824%, 12.4705882353%, 16.2352941176%);
+  background-color: rgb(87.5294117647%, 75.7411764706%, 76.8705882353%);
 }
 .list-group-item-danger.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(132, 31.8, 41.4);
-  border-color: rgb(132, 31.8, 41.4);
+  background-color: rgb(51.7647058824%, 12.4705882353%, 16.2352941176%);
+  border-color: rgb(51.7647058824%, 12.4705882353%, 16.2352941176%);
 }
 
 .list-group-item-light {
-  color: rgb(99.2, 99.6, 100);
-  background-color: rgb(253.6, 253.8, 254);
+  color: rgb(38.9019607843%, 39.0588235294%, 39.2156862745%);
+  background-color: rgb(99.4509803922%, 99.5294117647%, 99.6078431373%);
 }
 .list-group-item-light.list-group-item-action:hover, .list-group-item-light.list-group-item-action:focus {
-  color: rgb(99.2, 99.6, 100);
-  background-color: rgb(228.24, 228.42, 228.6);
+  color: rgb(38.9019607843%, 39.0588235294%, 39.2156862745%);
+  background-color: rgb(89.5058823529%, 89.5764705882%, 89.6470588235%);
 }
 .list-group-item-light.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(99.2, 99.6, 100);
-  border-color: rgb(99.2, 99.6, 100);
+  background-color: rgb(38.9019607843%, 39.0588235294%, 39.2156862745%);
+  border-color: rgb(38.9019607843%, 39.0588235294%, 39.2156862745%);
 }
 
 .list-group-item-dark {
-  color: rgb(19.8, 22.2, 24.6);
-  background-color: rgb(210.6, 211.4, 212.2);
+  color: rgb(7.7647058824%, 8.7058823529%, 9.6470588235%);
+  background-color: rgb(82.5882352941%, 82.9019607843%, 83.2156862745%);
 }
 .list-group-item-dark.list-group-item-action:hover, .list-group-item-dark.list-group-item-action:focus {
-  color: rgb(19.8, 22.2, 24.6);
-  background-color: rgb(189.54, 190.26, 190.98);
+  color: rgb(7.7647058824%, 8.7058823529%, 9.6470588235%);
+  background-color: rgb(74.3294117647%, 74.6117647059%, 74.8941176471%);
 }
 .list-group-item-dark.list-group-item-action.active {
   color: #fff;
-  background-color: rgb(19.8, 22.2, 24.6);
-  border-color: rgb(19.8, 22.2, 24.6);
+  background-color: rgb(7.7647058824%, 8.7058823529%, 9.6470588235%);
+  border-color: rgb(7.7647058824%, 8.7058823529%, 9.6470588235%);
 }
 
 .btn-close {
@@ -5638,7 +5638,7 @@ textarea.form-control-lg {
   width: 1rem;
   margin-left: -0.5rem;
   content: "";
-  border-bottom: 1px solid rgb(239.7, 239.7, 239.7);
+  border-bottom: 1px solid rgb(94%, 94%, 94%);
 }
 
 .bs-popover-start > .popover-arrow, .bs-popover-auto[data-popper-placement^=left] > .popover-arrow {
@@ -5661,7 +5661,7 @@ textarea.form-control-lg {
   padding: 0.5rem 1rem;
   margin-bottom: 0;
   font-size: 1rem;
-  background-color: rgb(239.7, 239.7, 239.7);
+  background-color: rgb(94%, 94%, 94%);
   border-bottom: 1px solid rgba(0, 0, 0, 0.2);
   border-top-left-radius: calc(0.3rem - 1px);
   border-top-right-radius: calc(0.3rem - 1px);
@@ -6087,56 +6087,56 @@ textarea.form-control-lg {
   color: #0d47a1;
 }
 .link-primary:hover, .link-primary:focus {
-  color: rgb(10.4, 56.8, 128.8);
+  color: rgb(4.0784313725%, 22.2745098039%, 50.5098039216%);
 }
 
 .link-secondary {
   color: #6c757d;
 }
 .link-secondary:hover, .link-secondary:focus {
-  color: rgb(86.4, 93.6, 100);
+  color: rgb(33.8823529412%, 36.7058823529%, 39.2156862745%);
 }
 
 .link-success {
   color: #2dbc63;
 }
 .link-success:hover, .link-success:focus {
-  color: rgb(87, 201.4, 130.2);
+  color: rgb(34.1176470588%, 78.9803921569%, 51.0588235294%);
 }
 
 .link-info {
   color: #0dcaf0;
 }
 .link-info:hover, .link-info:focus {
-  color: rgb(61.4, 212.6, 243);
+  color: rgb(24.0784313725%, 83.3725490196%, 95.2941176471%);
 }
 
 .link-warning {
   color: #ffc107;
 }
 .link-warning:hover, .link-warning:focus {
-  color: rgb(255, 205.4, 56.6);
+  color: rgb(100%, 80.5490196078%, 22.1960784314%);
 }
 
 .link-danger {
   color: #dc3545;
 }
 .link-danger:hover, .link-danger:focus {
-  color: rgb(176, 42.4, 55.2);
+  color: rgb(69.0196078431%, 16.6274509804%, 21.6470588235%);
 }
 
 .link-light {
   color: #f8f9fa;
 }
 .link-light:hover, .link-light:focus {
-  color: rgb(249.4, 250.2, 251);
+  color: rgb(97.8039215686%, 98.1176470588%, 98.431372549%);
 }
 
 .link-dark {
   color: #212529;
 }
 .link-dark:hover, .link-dark:focus {
-  color: rgb(26.4, 29.6, 32.8);
+  color: rgb(10.3529411765%, 11.6078431373%, 12.862745098%);
 }
 
 .ratio {
@@ -10279,14 +10279,14 @@ span.optional {
 }
 
 span.required {
-  background-color: rgb(250.1265822785, 226.8734177215, 229.1012658228);
-  border-color: rgb(235.0632911392, 139.9367088608, 149.0506329114);
+  background-color: rgb(98.0888557955%, 88.9699677339%, 89.843633656%);
+  border-color: rgb(92.1816827997%, 54.8771407297%, 58.4512285927%);
   font-weight: bold;
 }
 
 span.optional {
   background-color: #fff4d3;
-  border-color: rgb(255, 218.5, 109);
+  border-color: rgb(100%, 85.6862745098%, 42.7450980392%);
   font-style: italic;
   color: #000;
 }
