@@ -34,7 +34,6 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ steps.ruby.outputs.version }}
-          bundler-cache: true
           working-directory: tmp
 
       - name: Build docs
