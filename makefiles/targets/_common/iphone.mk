@@ -54,18 +54,14 @@ ifeq ($(_TARGET_VERSION_GE_12_1),1) # >= 12.1 {
 else # } else {
 	ARCHS ?= arm64
 endif # }
-else ifeq ($(_TARGET_VERSION_GE_7_0),1) # } >= 7.0 {
+else ifeq ($(_TARGET_VERSION_GE_7_0)$(_DEPLOY_VERSION_GE_5_0),11) # } >= 7.0, Deploy >= 5.0 {
 ifeq ($(_TARGET_VERSION_GE_12_1),1) # >= 12.1 {
 	ARCHS ?= armv7 arm64 arm64e
 else # } else {
 	ARCHS ?= armv7 arm64
 endif # }
 else ifeq ($(_TARGET_VERSION_GE_6_0),1) # } >= 6.0 {
-ifeq ($(_TARGET_VERSION_GE_7_0)$(_DEPLOY_VERSION_GE_5_0),11) # >= 7.0, Deploy >= 5.0 {
-	ARCHS ?= armv7 arm64
-else # } else {
 	ARCHS ?= armv7
-endif # }
 else ifeq ($(_TARGET_VERSION_GE_3_0),1) # } >= 3.0 {
 	ARCHS ?= armv6 armv7
 else # } < 3.0 {
