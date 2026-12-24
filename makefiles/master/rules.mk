@@ -200,7 +200,7 @@ update-theos::
 	$(ECHO_NOTHING)$(THEOS_BIN_PATH)/update-theos$(ECHO_END)
 
 troubleshoot::
-	@$(PRINT_FORMAT) "Be sure to check the troubleshooting page at https://theos.dev/docs/troubleshooting first."
+	@$(PRINT_FORMAT) "Be sure to check the help page at https://theos.dev/docs/help first."
 	@$(PRINT_FORMAT) "For support with build errors, ask on Discord: https://theos.dev/discord. If you think you've found a bug in Theos, check the issue tracker at: https://github.com/theos/theos/issues"
 	@echo
 
