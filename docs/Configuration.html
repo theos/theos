@@ -112,7 +112,7 @@ schema1.CFLAGS = -DSCHEMA1ENABLED
   </li>
   <li><code class="language-plaintext highlighter-rouge">$(ECHO_NOTHING)</code>
     <ul>
-      <li>Defines start of command user wants printed after it has run
+      <li>Defines start of command to run silently unless verbosity is enabled
         <ul>
           <li>Note that when verbosity is enabled, <code class="language-plaintext highlighter-rouge">set -o pipefail</code> is run beforehand</li>
         </ul>
@@ -121,7 +121,7 @@ schema1.CFLAGS = -DSCHEMA1ENABLED
   </li>
   <li><code class="language-plaintext highlighter-rouge">$(ECHO_END)</code>
     <ul>
-      <li>Defines end of command user wrapped in <code class="language-plaintext highlighter-rouge">$(ECHO_BEGIN)</code> or <code class="language-plaintext highlighter-rouge">$(ECHO_NOTHNG)</code></li>
+      <li>Defines end of command user wrapped in <code class="language-plaintext highlighter-rouge">$(ECHO_BEGIN)</code> or <code class="language-plaintext highlighter-rouge">$(ECHO_NOTHING)</code></li>
     </ul>
   </li>
   <li><code class="language-plaintext highlighter-rouge">$(STDERR_NULL_REDIRECT)</code>
@@ -299,9 +299,9 @@ schema1.CFLAGS = -DSCHEMA1ENABLED
     <span class="nv">something</span><span class="o">=</span>0
 <span class="k">else</span> <span class="k">ifneq</span> <span class="nv">($(variable2), $(variable-to-check-against))</span>
     <span class="nv">something</span><span class="o">=</span>1
-<span class="k">else</span> <span class="k">ifdef</span> <span class="nv">($(variable3))</span>
+<span class="k">else</span> <span class="k">ifdef</span> <span class="nv">variable3</span>
     <span class="nv">something</span><span class="o">=</span>2
-<span class="k">else</span> <span class="k">ifndef</span> <span class="nv">($(variable4))</span>
+<span class="k">else</span> <span class="k">ifndef</span> <span class="nv">variable4</span>
     <span class="nv">something</span><span class="o">=</span>3
 <span class="k">else</span>
     <span class="nv">something</span><span class="o">=</span>4

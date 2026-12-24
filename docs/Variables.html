@@ -534,7 +534,7 @@
       </li>
       <li>Can be configured on an architecture-specific basis
         <ul>
-          <li>e.g., INCLUDE_SDKVERSION_arm64, INCLUDE_SDKVERSIONarm64e, etc.</li>
+          <li>e.g., INCLUDE_SDKVERSION_arm64, INCLUDE_SDKVERSION_arm64e, etc.</li>
         </ul>
       </li>
     </ul>
@@ -975,7 +975,7 @@
   <li>THEOS_PACKAGE_INSTALL_PREFIX (str)
     <ul>
       <li>File path prefix to add to the install path (i.e., <code class="language-plaintext highlighter-rouge">/var/mobile/thing.txt</code> -&gt; <code class="language-plaintext highlighter-rouge">$(THEOS_PACKAGE_INSTALL_PREFIX)/var/mobile/thing.txt</code>)</li>
-      <li>Dependent on THEOS_PACKAGE_SCHEME unless explicitly set (default: <code class="language-plaintext highlighter-rouge">blank for rootful and "/var/jb/" for rootless</code>)</li>
+      <li>Dependent on THEOS_PACKAGE_SCHEME unless explicitly set (default: <code class="language-plaintext highlighter-rouge">blank for rootful and "/var/jb" for rootless</code>)</li>
       <li>Note that this is passed to the compiler and can thus be used in your code</li>
     </ul>
   </li>
@@ -1131,7 +1131,7 @@
       <li>Compression level to use with <code class="language-plaintext highlighter-rouge">dm.pl</code> (Theos’ <code class="language-plaintext highlighter-rouge">dpkg-deb</code> drop-in)</li>
       <li>Allowed levels are 0 to 9
         <ul>
-          <li>Default is 9 for bzip2, 6 for others, and 0 is equivalent to cat</li>
+          <li>Default is 1 for debug builds and 9 when <code class="language-plaintext highlighter-rouge">FINALPACKAGE=1</code> (0 is equivalent to cat)</li>
           <li>See https://github.com/theos/dm.pl#options</li>
         </ul>
       </li>
