@@ -1,0 +1,23 @@
+name: Unit Tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  unit-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout theos/theos
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Run unit tests
+        run: ./tests/run.sh
