@@ -1,0 +1,47 @@
+name: Makefile Tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  host-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout theos/theos
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Run host makefile tests
+        run: ./tests/test_makefiles.sh
+
+  sdk-tests:
+    runs-on: macos-latest
+    env:
+      THEOS: ${{ github.workspace }}
+
+    steps:
+      - name: Checkout theos/theos
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Checkout iOS 14.5 SDK
+        uses: actions/checkout@v4
+        with:
+          repository: theos/sdks
+          sparse-checkout: iPhoneOS14.5.sdk
+          path: sdks
+
+      - name: Install dependencies
+        run: brew install ldid dpkg
+
+      - name: Run SDK makefile tests
+        run: ./tests/test_mk_e2e.sh
