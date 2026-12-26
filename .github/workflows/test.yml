@@ -1,0 +1,86 @@
+name: Tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      tests_ref:
+        description: "Ref of theos/tests to run"
+        default: "main"
+        required: false
+
+jobs:
+  unit-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      THEOS: ${{ github.workspace }}/theos
+
+    steps:
+      - name: Checkout theos/theos
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          path: theos
+
+      - name: Checkout theos/tests
+        uses: actions/checkout@v4
+        with:
+          repository: theos/tests
+          ref: ${{ inputs.tests_ref || 'main' }}
+          path: tests
+
+      - name: Run unit tests
+        run: ./tests/run.sh unit
+
+  sdk-tests:
+    runs-on: macos-latest
+    env:
+      THEOS: ${{ github.workspace }}/theos
+
+    steps:
+      - name: Checkout theos/theos
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          path: theos
+
+      - name: Checkout theos/tests
+        uses: actions/checkout@v4
+        with:
+          repository: theos/tests
+          ref: ${{ inputs.tests_ref || 'main' }}
+          path: tests
+
+      - name: Checkout iOS 14.5 SDK
+        uses: actions/checkout@v4
+        with:
+          repository: theos/sdks
+          sparse-checkout: iPhoneOS14.5.sdk
+          path: theos/sdks
+
+      - name: Install dependencies
+        run: brew install ldid dpkg
+
+      - name: Get Orion cache key
+        id: orion-key
+        run: |
+          echo "orion=$(git -C theos/vendor/orion rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "swift=$(swift --version | head -n1 | shasum -a 256 | awk '{print $1}')" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Orion preprocessor
+        uses: actions/cache@v4
+        with:
+          path: theos/vendor/orion/.theos_build
+          key: orion-${{ runner.os }}-${{ steps.orion-key.outputs.orion }}-${{ steps.orion-key.outputs.swift }}
+
+      - name: Check template archives
+        run: cd theos/vendor/templates && ./integrity_check.sh
+
+      - name: Run SDK tests
+        run: ./tests/run.sh sdk
