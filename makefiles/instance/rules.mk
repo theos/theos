@@ -264,7 +264,7 @@ else
 endif
 endif
 endif
-	@for i in $(__USER_FILES); do \
+	@for i in $(filter $(__USER_FILES),$(_FILES)); do \
 		if [[ ! -f "$$i" ]]; then \
 			$(PRINT_FORMAT_ERROR) "File $$i does not exist." $(ERROR_END) \
 		fi; \
