@@ -159,6 +159,9 @@ _TARGET_ARCHS_COUNT = $(words $(TARGET_ARCHS))
 # through gen-commands.pl so that we can save them to the commands db
 export THEOS_GEN_COMPILE_COMMANDS
 ifeq ($(THEOS_GEN_COMPILE_COMMANDS) $(THEOS_CURRENT_ARCH),$(_THEOS_TRUE) $(firstword $(TARGET_ARCHS)))
+# GNU make strips leading "./" from $<; normalize __USER_FILES to match, and exclude
+# .swift files so C-family probes don't record bogus entries for Swift rules.
+__COMPILE_COMMANDS_CFAMILY_FILES = $(filter-out %.swift,$(patsubst ./%,%,$(__USER_FILES)))
 _TARGET_SWIFTC := $(TARGET_SWIFTC)
 # we use PWD instead of THEOS_PROJECT_DIR because the latter always refers to the root level project
 # so it isn't correct for subprojects.
@@ -167,11 +170,11 @@ TARGET_SWIFTC = $(THEOS_BIN_PATH)/gen-commands.pl $(_THEOS_TMP_COMPILE_COMMANDS_
 endif
 _TARGET_CXX := $(TARGET_CXX)
 ifneq ($(firstword $(_TARGET_CXX)),$(THEOS_BIN_PATH)/gen-commands.pl)
-TARGET_CXX = $(THEOS_BIN_PATH)/gen-commands.pl $(_THEOS_TMP_COMPILE_COMMANDS_FILE) $${PWD} cxx $(filter $(__USER_FILES),$<) -- $(_TARGET_CXX)
+TARGET_CXX = $(THEOS_BIN_PATH)/gen-commands.pl $(_THEOS_TMP_COMPILE_COMMANDS_FILE) $${PWD} cxx $(filter $(__COMPILE_COMMANDS_CFAMILY_FILES),$<) -- $(_TARGET_CXX)
 endif
 _TARGET_CC := $(TARGET_CC)
 ifneq ($(firstword $(_TARGET_CC)),$(THEOS_BIN_PATH)/gen-commands.pl)
-TARGET_CC = $(THEOS_BIN_PATH)/gen-commands.pl $(_THEOS_TMP_COMPILE_COMMANDS_FILE) $${PWD} cc $(filter $(__USER_FILES),$<) -- $(_TARGET_CC)
+TARGET_CC = $(THEOS_BIN_PATH)/gen-commands.pl $(_THEOS_TMP_COMPILE_COMMANDS_FILE) $${PWD} cc $(filter $(__COMPILE_COMMANDS_CFAMILY_FILES),$<) -- $(_TARGET_CC)
 endif
 endif
 
