@@ -84,7 +84,7 @@ endef
 define ___vercmp_expand_backward
 $(if $(filter $(words $(2)),$(words $(3))),, \
 $(if $(filter $(words $(3)),$(firstword $(sort $(words $(2)) $(words $(3))))),, \
-$(eval $(1) := 0 $(1)) \
+$(eval $(1) := 0 $(value $(1))) \
 $(call ___vercmp_expand_backward,$(1),$(value $(1)),$(3)) \
 ) \
 )
