@@ -4,12 +4,8 @@ all::
 	@echo "Theos version mismatch! common.mk [version $(or $(__THEOS_COMMON_MK_VERSION),0)] loaded in tandem with rules.mk [version $(or $(__THEOS_RULES_MK_VERSION),0)] Check that \$$\(THEOS\) is set properly!" >&2; exit 1
 endif
 
-# Determine whether we are on a modern enough version of make for us to enable parallel building.
-# --output-sync was added in make 4.0; output is hard to read without it. Xcode includes make 3.81.
-ifeq ($(_THEOS_IS_MAKE_GT_4_0),)
-_THEOS_IS_MAKE_GT_4_0 := $(call __vercmp,$(MAKE_VERSION),gt,4.0)
-endif
-
+# Parallel building requires Make 4.0+ for --output-sync; output is hard to read without it.
+# Xcode includes make 3.81. _THEOS_IS_MAKE_GT_4_0 is computed in common.mk.
 ifeq ($(THEOS_USE_PARALLEL_BUILDING),)
 ifeq ($(_THEOS_IS_MAKE_GT_4_0)$(THEOS_IGNORE_PARALLEL_BUILDING_NOTICE),)
 ifneq ($(shell $(or $(_THEOS_PLATFORM_GET_LOGICAL_CORES),:)),1)
