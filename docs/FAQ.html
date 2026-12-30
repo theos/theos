@@ -55,6 +55,59 @@
 <h2 id="how-do-i-use-swift-in-my-projects">How do I use Swift in my projects?</h2>
 <p>This information has moved to the <a href="./Swift.html">Swift</a> page.</p>
 
+<h2 id="how-do-i-avoid-checking-the-device-ip-address-before-every-install">How do I avoid checking the device IP address before every install?</h2>
+<p>A device’s Wi-Fi IP address can change. Its Bonjour name stays the same, so you can point an SSH host alias at that name and reuse the alias for every install.</p>
+
+<p>Add a host entry to <code class="language-plaintext highlighter-rouge">~/.ssh/config</code>:</p>
+
+<pre><code class="language-sshconfig">Host iphone
+  HostName &lt;device-name&gt;.local
+  User root
+</code></pre>
+
+<p><code class="language-plaintext highlighter-rouge">HostName</code> can be a hostname (such as the device’s <code class="language-plaintext highlighter-rouge">.local</code> Bonjour name) or an IP address. Use whichever stays reachable for your device.</p>
+
+<p>Then set <code class="language-plaintext highlighter-rouge">THEOS_DEVICE_IP</code> to the alias. Keep a default in your shell profile or in <a href="./Configuration.html#config-file"><code class="language-plaintext highlighter-rouge">~/.config/theos/rc.mk</code></a>:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">export </span><span class="nv">THEOS_DEVICE_IP</span><span class="o">=</span>iphone
+</code></pre></div></div>
+
+<p>Leave <code class="language-plaintext highlighter-rouge">THEOS_DEVICE_PORT</code> unset unless you need to override the port SSH would use. Keep the device address out of the project Makefile so other people can build the project.</p>
+
+<h2 id="how-do-i-install-to-more-than-one-device">How do I install to more than one device?</h2>
+<p>Add an SSH host alias for each device in <code class="language-plaintext highlighter-rouge">~/.ssh/config</code>:</p>
+
+<pre><code class="language-sshconfig">Host iphone-se
+  HostName iPhone-SE.local
+  User root
+
+Host iproxy
+  HostName localhost
+  Port 2222
+  User root
+</code></pre>
+
+<p><code class="language-plaintext highlighter-rouge">HostName</code> can be a hostname (such as the device’s <code class="language-plaintext highlighter-rouge">.local</code> Bonjour name) or an IP address. Set <code class="language-plaintext highlighter-rouge">THEOS_DEVICE_IP</code> to the alias of the device you want to use. Keep a default in your shell profile or in <a href="./Configuration.html#config-file"><code class="language-plaintext highlighter-rouge">~/.config/theos/rc.mk</code></a>:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">export </span><span class="nv">THEOS_DEVICE_IP</span><span class="o">=</span>iphone-se
+</code></pre></div></div>
+
+<p>To target a different device for a single command, pass the alias to <code class="language-plaintext highlighter-rouge">make</code>:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>make <span class="k">do </span><span class="nv">THEOS_DEVICE_IP</span><span class="o">=</span>iproxy
+</code></pre></div></div>
+
+<p>Leave <code class="language-plaintext highlighter-rouge">THEOS_DEVICE_PORT</code> unset when the alias already sets <code class="language-plaintext highlighter-rouge">Port</code>. A value in the environment overrides the port from SSH config.</p>
+
+<p>To install the last built package on several devices, loop over the aliases:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">for </span>device <span class="k">in </span>iphone-se iproxy<span class="p">;</span> <span class="k">do
+  </span>make <span class="nb">install </span><span class="nv">THEOS_DEVICE_IP</span><span class="o">=</span><span class="s2">"</span><span class="nv">$device</span><span class="s2">"</span>
+<span class="k">done</span>
+</code></pre></div></div>
+
+<p>Keep device addresses out of the project Makefile so other people can build the project.</p>
+
 <h2 id="installing-to-a-device-that-only-accepts-ssh-rsa-fails-how-do-i-fix-it">Installing to a device that only accepts <code class="language-plaintext highlighter-rouge">ssh-rsa</code> fails. How do I fix it?</h2>
 <p>OpenSSH 8.8 and later disable the SHA-1 <code class="language-plaintext highlighter-rouge">ssh-rsa</code> signature algorithm by default, which includes macOS 13 Ventura and newer. Older jailbreak SSH servers, such as Cydia’s OpenSSH 6.7p1 or Dropbear older than 2020.79, only support <code class="language-plaintext highlighter-rouge">ssh-rsa</code>, so <code class="language-plaintext highlighter-rouge">make install</code> fails to connect.</p>
 
