@@ -130,6 +130,15 @@ __schema_var_last = $(strip $($(lastword $(call __schema_defined_var_names,$(1),
 include $(THEOS_MAKE_PATH)/vercmp.mk
 include $(THEOS_MAKE_PATH)/target.mk
 
+# Target makefiles use this to decide whether Darwin toolchain paths can be
+# cached with __simplify. Make 3 skips that because __simplify can truncate
+# text. Parallel building in master/rules.mk also requires Make 4.0+.
+# Compute this before target makefiles load. Do not export it: a recursive
+# child must recompute the flag from its own MAKE_VERSION.
+ifeq ($(_THEOS_IS_MAKE_GT_4_0),)
+_THEOS_IS_MAKE_GT_4_0 := $(call __vercmp,$(MAKE_VERSION),gt,4.0)
+endif
+
 THEOS_LAYOUT_DIR_NAME ?= layout
 THEOS_LAYOUT_DIR ?= $(THEOS_PROJECT_DIR)/$(THEOS_LAYOUT_DIR_NAME)
 ifeq ($(_THEOS_HAS_STAGING_LAYOUT),)
@@ -182,6 +191,14 @@ endif
 
 _THEOS_TARGET_NAME_DEFINE := $(shell echo "$(THEOS_TARGET_NAME)" | tr 'a-z' 'A-Z')
 
+# Expand exported toolchain paths before export. GNU Make 4.4+ passes exported
+# variables to $(shell). Expanding a still-recursive TARGET_CXX there can nest
+# xcrun and make __simplify store an empty compiler path.
+TARGET_CC := $(TARGET_CC)
+TARGET_CXX := $(TARGET_CXX)
+TARGET_LD := $(TARGET_LD)
+TARGET_STRIP := $(TARGET_STRIP)
+TARGET_CODESIGN_ALLOCATE := $(TARGET_CODESIGN_ALLOCATE)
 export TARGET_CC TARGET_CXX TARGET_LD TARGET_STRIP TARGET_CODESIGN_ALLOCATE TARGET_CODESIGN TARGET_CODESIGN_FLAGS
 
 THEOS_TARGET_INCLUDE_PATH := $(THEOS_INCLUDE_PATH)/$(THEOS_TARGET_NAME)
